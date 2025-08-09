@@ -1,0 +1,3 @@
+C:/Users/Salvatore/Documents/ShiftAndWin/build/CMakeFiles/Shift_and_Win.dir
+C:/Users/Salvatore/Documents/ShiftAndWin/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Salvatore/Documents/ShiftAndWin/build/CMakeFiles/ZERO_CHECK.dir
