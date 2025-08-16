@@ -336,6 +336,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClCompile Include="C:\Users\Salvatore\Documents\ShiftAndWin\ui_logic.cpp" />
     <ClCompile Include="C:\Users\Salvatore\Documents\ShiftAndWin\options.cpp" />
     <ClCompile Include="C:\Users\Salvatore\Documents\ShiftAndWin\utility_functions.cpp" />
+    <ClCompile Include="C:\Users\Salvatore\Documents\ShiftAndWin\file_management.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

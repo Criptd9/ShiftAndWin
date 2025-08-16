@@ -111,16 +111,29 @@ void ChangeVolume(int &volume, char key, int y_position_volume_bar, int info_1_t
     SetTextColor(7 | FOREGROUND_INTENSITY); //Imposta il colore del testo su grigio
 }
 
-void ChangeLanguage(int &current_language, char key, const std::vector<std::string>languages){
+void ChangeLanguage(int &current_language, char key, int y_position_language_text, int info_1_text_y_position, int info_2_text_y_position, int n_of_languages, std::vector<std::string>languages){
     bool run = true;
 
     while(run){
         SetTextColor(FOREGROUND_BLUE | FOREGROUND_INTENSITY);
-        gotoxy(26, 2);
+        gotoxy(26, y_position_language_text);
         std::cout<<"                     "; //Cancella il testo vecchio
-        gotoxy(26, 2);
-        std::cout<<languages[current_language];
+        gotoxy(26, y_position_language_text);
+        std::cout<<"<|"<<languages[current_language]<<"|>";
+
+        SetTextColor(7 | FOREGROUND_INTENSITY); //Imposta il colore del testo su grigio
+
+        gotoxy(0, info_1_text_y_position);
+        std::cout<<"Press the left and right arrow keys to change the language.";
+        gotoxy(0, info_2_text_y_position);
+        std::cout<<"Press the enter key to confirm the language.";
 
         key = _getch();
+
+        current_language = ChangeOption(current_language, key, n_of_languages, ARROW_LEFT_AND_RIGHT_KEY);
+
+        if(key == ENTER_KEY){
+            run = false;
+        }
     }
 }

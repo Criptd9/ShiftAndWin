@@ -14,7 +14,7 @@ endif()
 
 include_directories(headers)
 
-add_executable(Shift_and_Win main.cpp ui.cpp ui_logic.cpp options.cpp utility_functions.cpp)
+add_executable(Shift_and_Win main.cpp ui.cpp ui_logic.cpp options.cpp utility_functions.cpp file_management.cpp)
 
 if(WIN32)
     target_link_libraries(Shift_and_Win PRIVATE user32)

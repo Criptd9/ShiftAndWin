@@ -8,3 +8,4 @@ int ChangeOption(int current_option, char key, int max_n_of_option, KeySet key_s
 void Exit_function(bool &loop_run, bool &run);
 void Continue_function(bool &run);
 void ChangeVolume(int &volume, char key, int y_position_volume_bar, int info_1_text_y_position, int info_2_text_y_position);
+void ChangeLanguage(int &current_language, char key, int y_position_language_text, int info_1_text_y_position, int info_2_text_y_position, int n_of_languages, std::vector<std::string>languages);

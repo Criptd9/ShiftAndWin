@@ -16,6 +16,9 @@
     <ClCompile Include="C:\Users\Salvatore\Documents\ShiftAndWin\utility_functions.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\Salvatore\Documents\ShiftAndWin\file_management.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="C:\Users\Salvatore\Documents\ShiftAndWin\CMakeLists.txt" />
